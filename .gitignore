@@ -1,0 +1,22 @@
+﻿# XAMPP
+xampp/
+*.log
+
+# Environment / secrets
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+
+# PHP cache
+.phpunit.result.cache
